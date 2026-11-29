@@ -1,3 +1,4 @@
+VERSAO="1.0.0"
 tarefas = []
 
 def listar_tarefas():
